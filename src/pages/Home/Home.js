@@ -1,5 +1,5 @@
 import React from "react";
-import Layout from "../../componets/Layouts/Layout";
+import Layout from "../../components/Layouts/Layout";
 import "../../styles/HomeStyle.css";
 import Section1 from "./Section1";
 import Section2 from "./Section2";
