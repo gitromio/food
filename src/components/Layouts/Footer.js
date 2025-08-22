@@ -61,24 +61,19 @@ function Footer() {
                 <p>Quaerat neque purus ipsum</p>
                 <ul className="list-unstyled text-center mt-2">
                   <li>
-                    <Link to="/">
+                    <a href="https://www.facebook.com/romit.acharya.37" target="_blank" rel="noopener noreferrer">
                       <i class="bi bi-facebook"></i>
-                    </Link>
+                    </a>
                   </li>
                   <li>
-                    <Link to="/">
-                      <i class="bi bi-twitter"></i>
-                    </Link>
-                  </li>
-                  <li>
-                    <Link to="/">
+                    <a href="https://www.instagram.com/acharyaromit/" target="_blank" rel="noopener noreferrer">
                       <i class="bi bi-instagram"></i>
-                    </Link>
+                    </a>
                   </li>
                   <li>
-                    <Link to="/">
+                    <a href="https://www.youtube.com/@romitacharya2956" target="_blank" rel="noopener noreferrer">
                       <i class="bi bi-youtube"></i>
-                    </Link>
+                    </a>
                   </li>
                 </ul>
               </div>
@@ -90,7 +85,7 @@ function Footer() {
                 <ul className="list-unstyled text-center mb-0">
                   <li>
                     <Link to="/">
-                      © 2023 <span>CODE4EDUCATION</span>. All Rights Reserved
+                      © 2025 <span>ROMITACHARYA</span>. All Rights Reserved
                     </Link>
                   </li>
                   <li>
